@@ -1,0 +1,21 @@
+---
+title: "WeatherGraphs"
+output: html_document
+---
+
+```{r}
+library(EikanasFlagWeather)
+library(tidyverse)
+```
+
+
+```{r}
+ggplot(weather, aes(DATE, PRCP))+
+  geom_point()
+```
+```{r}
+ggplot(weather, aes(TMAX, PRCP))+
+  geom_point()
+```
+
+
